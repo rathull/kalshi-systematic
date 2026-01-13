@@ -1,0 +1,7 @@
+[project]
+name = "kalshi-systematic"
+version = "0.1.0"
+description = "ACM ICPC at UCLA W26 Project"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
