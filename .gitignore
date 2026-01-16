@@ -156,6 +156,8 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+kalshi_api_private_key.txt
+kalshi_demo_api_private_key.txt
 
 # Spyder project settings
 .spyderproject

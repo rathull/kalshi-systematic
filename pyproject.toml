@@ -1,7 +1,15 @@
 [project]
 name = "kalshi-systematic"
 version = "0.1.0"
-description = "ACM ICPC at UCLA W26 Project"
+description = "Momentum trading strategy for Kalshi prediction markets"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "cryptography>=46.0.3",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+kalshi = "main:main"
